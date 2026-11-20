@@ -25,7 +25,7 @@ export default function MapPage() {
         <HeatMap />
       </div>
       <Link href="/" className="btn btn-ghost mt-6">
-        Back to Movement Hub
+        Back to Movement Hub clean app
       </Link>
     </main>
   );
